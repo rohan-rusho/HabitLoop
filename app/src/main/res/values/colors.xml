@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#4F5BD5</color>
+    <color name="primary_light">#E8EBFF</color>
+    <color name="background">#E3F2FD</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#6B6B6B</color>
+    <color name="danger">#E53935</color>
+    <color name="accent_violet">#7C4DFF</color>
+    <color name="accent_light_violet">#F3E5F5</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_light_blue">#E3F2FD</color>
+    <color name="divider">#EEEEEE</color>
+    <color name="streak_fire">#FF9800</color>
+</resources>
